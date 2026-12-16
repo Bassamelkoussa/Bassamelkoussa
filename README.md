@@ -12,9 +12,11 @@ I'm an AI engineer focused on generative AI and rapid prototyping. I work on ret
 
 ## Learning materials
 
-- [Arabic sentiment analysis](https://github.com/Bassamelkoussa/genai-day-3/blob/main/4-Arabic_Sentiment_Analysis.ipynb)
-- [Data exploration and regression](https://github.com/Bassamelkoussa/ML-day-4)
-- [Python for data analysis](https://github.com/Bassamelkoussa/day-5)
+[Applied Data Science and AI](https://github.com/Bassamelkoussa/applied-data-science-and-ai) brings together 20 Python notebooks in seven modules. Start with data exploration, evaluate a model, then prototype an automation for a real business decision.
+
+- [Explore housing data](https://github.com/Bassamelkoussa/applied-data-science-and-ai/tree/main/02-data-analysis)
+- [Compare machine learning models](https://github.com/Bassamelkoussa/applied-data-science-and-ai/tree/main/04-machine-learning)
+- [Evaluate Arabic sentiment predictions](https://github.com/Bassamelkoussa/applied-data-science-and-ai/tree/main/05-generative-ai)
 
 ## Tools I use
 
